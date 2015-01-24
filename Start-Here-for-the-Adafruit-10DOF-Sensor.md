@@ -1,0 +1,19 @@
+# Getting Started
+
+The Adafruit 10dof sensor card has 3 axis accelerometer, gyroscope, and magnetometer, and a barometer. Adafruit supplies most of the drivers for the code and the code here runs on the *Uno* and the *Duemilanove*.
+
+# Wiring
+
+* Connect the SCL pin on the sensor card to the SCL pin on the Arduino. This is A5 for the *Uno* and *Due*.
+
+* Connect the SDA pin on the sensor card to the SDA pin on the Arduino. This is A4 for the *Uno* and the *Due*.
+
+* Connect the GND pin to the GND on the Arduino.
+
+* Connect the VIN on the card to the 5V on the Arduino.
+
+# External Resources 
+
+[Adafruit Product Sheet](http://www.adafruit.com/product/1604)
+
+[Adafruit Software Documentation](https://learn.adafruit.com/adafruit-10-dof-imu-breakout-lsm303-l3gd20-bmp180/software)

@@ -14,6 +14,8 @@ The Adafruit 10dof sensor card has 3 axis accelerometer, gyroscope, and magnetom
 
 # External Resources 
 
+[Accel/Magnetometer Datasheet](http://www.adafruit.com/datasheets/LSM303DLHC.PDF) Use this for resetting the registers to increase sampling rate.
+
 [Adafruit Product Sheet](http://www.adafruit.com/product/1604)
 
 [Adafruit Software Documentation](https://learn.adafruit.com/adafruit-10-dof-imu-breakout-lsm303-l3gd20-bmp180/software)

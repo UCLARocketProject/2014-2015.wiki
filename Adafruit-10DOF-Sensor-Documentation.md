@@ -4,7 +4,7 @@ The Adafruit 10dof sensor card has 3 axis accelerometer, gyroscope, and magnetom
 
 # Custom Modifications
 
-Adafruit libraries are compatible with the accelerometer/magnetometer chip (LSM303) but they do not allow for us to set the speed of our sensor and it is, by default, set to 10Hz. We have edited the library to allow for register editing so we can increase the speed. You need to use our library if you want to read faster than 10Hz.
+Adafruit libraries are compatible with the accelerometer/magnetometer chip (LSM303) but they do not allow for us to set the speed of our sensor and it is, by default, set to 10Hz. We have [edited the library](https://github.com/UCLARocketProject/2014-2015/tree/master/libraries/URP_LSM303) to allow for register editing so we can increase the speed. You need to use our library if you want to read faster than 10Hz. You can look at the [LSM303 datasheet](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/DM00027543.pdf) for more information on the registers.
 
 # Wiring
 

@@ -9,8 +9,12 @@ which in turn hands it off to a flight radio for transmission back to the ground
 The ground-based receiver in turns gives the data to a laptop, which generates
 a plot in real-time. See the [full spec](https://github.com/UCLARocketProject/2014-2015/wiki/Specification:-Telemetry-Data). 
 
-# Arduino Modules
+### Arduino Modules
 
 [SD Card Documentation](https://github.com/UCLARocketProject/2014-2015/wiki/SD-Card-Documentation)
 
 [Adafruit 10DOF Documentation](https://github.com/UCLARocketProject/2014-2015/wiki/Adafruit-10DOF-Sensor-Documentation)
+
+[Intro to Arduino](https://github.com/UCLARocketProject/2014-2015/wiki/Intro-to-Arduino)
+
+[Common Arduino Problems and Theif Fixes](https://github.com/UCLARocketProject/2014-2015/wiki/Common-Arduino-Problems-and-their-fixes)

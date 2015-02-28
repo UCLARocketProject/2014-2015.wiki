@@ -2,7 +2,7 @@ Our payload acts as real-time beacon and flight recorder. To implement this, we 
 
 ## Toolchain 
 
-`
+```
 Arduino 
    |    Array of telemetry bytes: [ accel.x, accel.y, accel.z, pitch, roll, heading]
    |    Planned: GPS, barometric data
@@ -15,7 +15,7 @@ Arduino
    |    Receiving end sends data over USB to laptop
    V  
  Plot   Final plots of data
-`
+```
 
 
 ## Robustness

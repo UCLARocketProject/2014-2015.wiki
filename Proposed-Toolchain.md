@@ -19,7 +19,7 @@ Final plots of data
 
 ## Modules
 
-[serialtoplot](https://github.com/UCLARocketProject/2014-2015/wiki/Specification:-serialtoplot)
+[serialtoplot](https://github.com/UCLARocketProject/2014-2015/wiki/Specification:-serialtoplot) Continuously reads data from the USB Serial port and stores it in a buffer.
 
 ## Robustness
 

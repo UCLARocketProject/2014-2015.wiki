@@ -4,17 +4,17 @@ Our payload acts as real-time beacon and flight recorder. To implement this, we 
 
 ```
 Arduino 
-   |    Array of telemetry bytes: [ accel.x, accel.y, accel.z, pitch, roll, heading]
-   |    Planned: GPS, barometric data
-   |    If time: Detection of attempted parachute deployment
+   |  Array of telemetry bytes: [ accel.x, accel.y, accel.z, pitch, roll, heading]
+   |  Planned: GPS, barometric data
+   |  If time: Detection of attempted parachute deployment
    V 
  Radio 
-   |    Transmitter on rocket sends telemetry bytes to receiving end on ground
+   |  Transmitter on rocket sends telemetry bytes to receiving end on ground
    V 
   USB
-   |    Receiving end sends data over USB to laptop
+   |  Receiving end sends data over USB to laptop
    V  
- Plot   Final plots of data
+Final plots of data
 ```
 
 

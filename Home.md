@@ -13,6 +13,11 @@ which in turn hands it off to a flight radio for transmission back to the ground
 The ground-based receiver in turns gives the data to a laptop, which generates
 a plot in real-time. See the [full spec](https://github.com/UCLARocketProject/2014-2015/wiki/Specification:-Telemetry-Data). 
 
+### Data Plotting 
+
+Orthogonal to all other modules, this module plots our data. See the full description 
+of its [API](https://github.com/UCLARocketProject/2014-2015/wiki/Specification:-Data-Plotting). 
+
 ## Arduino Modules
 
 If you're new to Arduino, see [this introduction](https://github.com/UCLARocketProject/2014-2015/wiki/Intro-to-Arduino). When you (inevitably) run into issues, try these [common fixes](https://github.com/UCLARocketProject/2014-2015/wiki/Common-Arduino-Problems-and-their-fixes). 

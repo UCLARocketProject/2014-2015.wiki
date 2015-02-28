@@ -9,7 +9,15 @@ Adafruit libraries are compatible with the accelerometer/magnetometer chip (LSM3
 
 # Libraries
 
-We are using the Adafruit libraries for all the chips except for the LSM303 (accelerometer and magnetometer) which we have created our own.
+[Adafruit Unified Sensor Driver](https://github.com/adafruit/Adafruit_Sensor)
+
+[Adafruit Triple Axis Gyro](https://github.com/adafruit/Adafruit_L3GD20_U)
+
+[Adafruit Barometer](https://github.com/adafruit/Adafruit_BMP085_Unified)
+
+[Adafruit 10DOF Library](https://github.com/adafruit/Adafruit_10DOF)
+
+(URP Custom Accel/Mag Library)[https://github.com/UCLARocketProject/2014-2015/tree/master/libraries/URP_LSM303]
 
 ## Wiring
 

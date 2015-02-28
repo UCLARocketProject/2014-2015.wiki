@@ -1,4 +1,6 @@
-## Real-time 3D vector
+The `telemetryplot`module is designed to generate plots of rocket telemetry data. 
+
+## 3D vector
 
 ## Level Plots of Acceleration Components
 

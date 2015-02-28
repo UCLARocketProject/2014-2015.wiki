@@ -4,7 +4,7 @@ Our payload acts as real-time beacon and flight recorder. To implement this, we 
 
 ```
 Arduino 
-   |  Array of telemetry bytes: [ accel.x, accel.y, accel.z, pitch, roll, heading]
+   |  Array of telemetry bytes: [accel.x, accel.y, accel.z, pitch, roll, heading]
    |  Planned: GPS, barometric data
    |  If time: Detection of attempted parachute deployment
    V 

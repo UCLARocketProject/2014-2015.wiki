@@ -2,6 +2,10 @@
 
 The Adafruit 10dof sensor card has 3 axis accelerometer, gyroscope, and magnetometer, and a barometer. Adafruit supplies most of the drivers for the code and the code here runs on the *Uno* and the *Duemilanove*.
 
+# Custom Modifications
+
+Adafruit libraries are compatible with the accelerometer/magnetometer chip (LSM303) but they do not allow for us to set the speed of our sensor and it is, by default, set to 10Hz. We have edited the library to allow for register editing so we can increase the speed. You need to use our library if you want to read faster than 10Hz.
+
 # Wiring
 
 * Connect the SCL pin on the sensor card to the SCL pin on the Arduino. This is A5 for the *Uno* and *Due*.

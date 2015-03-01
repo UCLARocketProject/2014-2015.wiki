@@ -1,4 +1,5 @@
-Our payload acts as real-time beacon and flight recorder. To implement this, we need to build a robust toolchain. 
+Our payload acts as real-time beacon and flight recorder. To implement this, we need to 
+build a robust, fault-tolerant system at every step. 
 
 ## Toolchain 
 

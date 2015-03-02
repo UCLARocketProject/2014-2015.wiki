@@ -2,6 +2,8 @@
 
 This module is designed to read data from the USB serial port. The data over the USB serial port is given to us using a USB module that is receiving data from the radio in real time.
 
+The Serial reading is going to be using the [pyserial library](http://pyserial.sourceforge.net/). The RxArduino will do no formatting and solely serves as a connector between the RxRadio and the computer. To increase bandwidth of the toolchain we will be doing post processing and data formatting in the *serialtoplot* script.
+
 ## Spec
 
 serialtousb is continuously reading data from the usb serial driver and loading it into a buffer.

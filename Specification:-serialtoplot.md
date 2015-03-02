@@ -1,18 +1,76 @@
 ## Purpose
 
-This module is designed to read data from the USB serial port. The data over the USB serial port is given to us using the RxArduino.
+This multithreaded module is designed to read data from the USB serial port. 
+We assume this data is coming from an Arduino that is passing on data from 
+the receiving radio. 
 
-The Serial reading is going to be using the [pyserial library](http://pyserial.sourceforge.net/). The RxArduino will do no formatting and solely serves as a connector between the RxRadio and the computer. To increase bandwidth of the toolchain we will be doing post processing and data formatting in the *serialtoplot* script.
+Abbreviations used: 
+
+- RxRadio: The on-ground, receiving radio
+- RxArduino: The Arduino paired with—and receiving data from—the RxRadio
+
+To read from serial, we use the  [PySerial library](http://pyserial.sourceforge.net/). 
+The RxArduino will perform no data processing or formatting and serves solely as a relay between 
+the RxRadio and the computer. Instead, all data-handling for final plotting is
+performed by the computer, as part of this `serialtoplot` module. The end result 
+is greatly enhanced throughput for the Telemetry data-chain. One need only 
+compare the GFLOPS for an average laptop and an Arduino Uno to see why. 
+
+## API
+
+### `serialtoplot` Class
+
+Derived from object: 
+
+```python
+   class serialtoplot(object):
+```
+
+serialtoplot continuously reads data from the USB serial port
+into a data buffer. We double-buffer, with a second buffer used
+for the next set of data while we process the first. 
+
+A timeline view, with time increasing left-to-right: 
 
 
-## Spec
+#### Methods
 
-serialtousb is continuously reading data from the usb serial driver and loading it into a buffer.
+#### __init__()
 
-**list serialtousb.getAccel()**
+`__init__(self, serialport, timeout)`
 
-returns a list of size 3 that contains acceleration in the x, y, and z directions. Example: [accelX, accelY, accelZ]
+Returns a new instance of a `serialtoplot` object. 
 
-**list serialtousb.getAngle()**
+Arguments (all required): 
 
-returns a list of size 3 that contains the angle of the sensor. Example: [roll, pitch, heading]
+- `serialport`: The serial port name. Example: '/dev/tty.USB-Modem'
+- `timeout`:    The timeout limit, in seconds. Example: '5'
+
+
+#### readFromSerial()
+
+
+
+
+
+##### getAccel()
+
+`serialtoplot.getAccel(self)`
+
+Returns a list of size 3 that contains acceleration 
+in the x, y, and z directions, in that order. 
+
+Returns `None` upon failure. 
+
+Example return value: [accelX, accelY, accelZ]
+
+##### getOrientation()
+
+`serialtousb.getOrientation(self)`
+
+Returns a list of size 3 that contains the sensor orientation,
+as translated to pitch, roll, and heading, in that order.
+
+Returns `None` upon failure.  
+
+Example return value: [roll, pitch, heading]

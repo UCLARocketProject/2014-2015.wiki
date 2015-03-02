@@ -9,12 +9,13 @@ Abbreviations used:
 - RxRadio: The on-ground, receiving radio
 - RxArduino: The Arduino paired with—and receiving data from—the RxRadio
 
-To read from serial, we use the  [PySerial library](http://pyserial.sourceforge.net/). 
+To read from serial, we use the [PySerial library](http://pyserial.sourceforge.net/). 
 The RxArduino will perform no data processing or formatting and serves solely as a relay between 
 the RxRadio and the computer. Instead, all data-handling for final plotting is
 performed by the computer, as part of this `serialtoplot` module. The end result 
 is greatly enhanced throughput for the Telemetry data-chain. One need only 
 compare the GFLOPS for an average laptop and an Arduino Uno to see why. 
+
 
 ## API
 
@@ -28,20 +29,26 @@ A `serialtoplot` object continuously reads data from the USB serial port
 into a data buffer. We double-buffer, with a second buffer used
 for the next set of data while we process the first. 
 
+[Threading synchronization TBD]
+
 A timeline view, with time increasing left-to-right: 
 
+```
+read:       ---   ---   ---
 
-Te :calendar: read
-----
+format:           ---   ---
+```
 
-
+Notice there is an startup lag as we fill the first buffer. 
 
 
 #### Methods
 
 #### __init__()
 
-`__init__(self, serialport, timeout)`
+```python
+__init__(self, serialport, timeout)
+```
 
 Returns a new instance of a `serialtoplot` object. 
 
@@ -53,13 +60,23 @@ Arguments (all required):
 
 #### beginSerialRead()
 
+```python
+beginSerialRead(self)
+```
 
+#### endSerialRead()
+
+```python
+endSerialRead(self)
+```
 
 
 
 ##### getAccel()
 
-`serialtoplot.getAccel(self)`
+```python
+getAccel(self)
+```
 
 Returns a list of size 3 that contains acceleration 
 in the x, y, and z directions, in that order. 
@@ -70,7 +87,9 @@ Example return value: [accelX, accelY, accelZ]
 
 ##### getOrientation()
 
-`serialtousb.getOrientation(self)`
+```python
+getOrientation(self)
+```
 
 Returns a list of size 3 that contains the sensor orientation,
 as translated to pitch, roll, and heading, in that order.

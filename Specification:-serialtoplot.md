@@ -14,7 +14,7 @@ To read from serial, we use the [PySerial library](http://pyserial.sourceforge.n
 The RxArduino will perform no data processing or formatting and serves solely as a relay between 
 the RxRadio and the computer. Instead, all data-handling for final plotting is
 performed by the computer, as part of this `serialtoplot` module. The end result 
-is greatly enhanced throughput for the Telemetry data-chain. One need only 
+is greatly enhanced throughput for the Telemetry data chain. One need only 
 compare the GFLOPS for an average laptop and an Arduino Uno to see why. 
 
 

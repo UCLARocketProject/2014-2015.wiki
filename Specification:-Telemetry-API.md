@@ -1,7 +1,9 @@
 Our payload acts as real-time beacon and flight recorder. To implement this,
 we need to implement a robust API at every step. 
 
-## Data Flow Sequence 
+## Data Flow Sequence (Flight)
+
+### Overview
 
 ```
 Arduino 
@@ -18,7 +20,31 @@ Arduino
 Final plots of data
 ```
 
-## Modules
+### Arduino-to-Radio
+
+
+
+### Radio-to-Radio
+
+
+
+### Radio-to-Laptop
+
+[serialtoplot](https://github.com/UCLARocketProject/2014-2015/wiki/Specification:-serialtoplot) Continuously reads data from the USB Serial port and stores it in a buffer.
+
+## Data Flow Sequence (Testing)
+
+### Arduino-to-Radio
+
+
+
+### Radio-to-Radio
+
+
+
+### Radio-to-Laptop
+
+[serialtoplot](https://github.com/UCLARocketProject/2014-2015/wiki/Specification:-serialtoplot) Continuously reads data from the USB Serial port and stores it in a buffer.
 
 
 
@@ -31,15 +57,3 @@ for the defunct sensor will be an error code. This will be tested by steadily
 disconnecting every sensor but GPS in all possible orders. 
 
 
-
-## Arduino-to-Radio
-
-
-
-## Radio-to-Radio
-
-
-
-## Radio-to-Laptop
-
-[serialtoplot](https://github.com/UCLARocketProject/2014-2015/wiki/Specification:-serialtoplot) Continuously reads data from the USB Serial port and stores it in a buffer.

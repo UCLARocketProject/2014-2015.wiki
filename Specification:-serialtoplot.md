@@ -20,17 +20,21 @@ compare the GFLOPS for an average laptop and an Arduino Uno to see why.
 
 ### `serialtoplot` Class
 
-Derived from object: 
-
 ```python
    class serialtoplot(object):
 ```
 
-serialtoplot continuously reads data from the USB serial port
+A `serialtoplot` object continuously reads data from the USB serial port
 into a data buffer. We double-buffer, with a second buffer used
 for the next set of data while we process the first. 
 
 A timeline view, with time increasing left-to-right: 
+
+
+Te :calendar: read
+----
+
+
 
 
 #### Methods
@@ -47,7 +51,7 @@ Arguments (all required):
 - `timeout`:    The timeout limit, in seconds. Example: '5'
 
 
-#### readFromSerial()
+#### beginSerialRead()
 
 
 

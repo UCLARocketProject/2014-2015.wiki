@@ -1,5 +1,8 @@
-Our payload acts as real-time beacon and flight recorder. To implement this,
-we need to implement a robust API at every step. 
+## Purpose
+
+Our payload acts as a real-time geolocation beacon and telemetry flight recorder.
+To gather, transmit, receive, process, and present that data, a full system must 
+be built. Our telemetry system is specified below. 
 
 ## Data Flow Sequence (Flight)
 

@@ -1,7 +1,9 @@
 ## Purpose
 
 `serialtoplot` is a multithreaded module designed to read telemetry data from the USB serial port, 
-as relayed by an Arduino linked to the receiving radio.
+as relayed by an Arduino linked to the receiving radio. Multithreading is accomplished with 
+the [threading](https://docs.python.org/2/library/threading.html#module-threading) and 
+[thread](https://docs.python.org/2/library/thread.html#module-thread) modules provided natively by Python.
 
 Abbreviations used: 
 

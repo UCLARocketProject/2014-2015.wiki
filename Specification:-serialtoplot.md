@@ -1,8 +1,7 @@
 ## Purpose
 
-This multithreaded module is designed to read data from the USB serial port. 
-We assume this data is coming from an Arduino that is passing on data from 
-the receiving radio. 
+`serialtoplot` is a multithreaded module designed to read telemetry data from the USB serial port, 
+as relayed by an Arduino linked to the receiving radio.
 
 Abbreviations used: 
 

@@ -71,6 +71,10 @@ Begin reading from the serial port.
 `getAccel()` and `getOrientation()` will now
 succeed if the radio is connected. 
 
+Returns 'True' upon success and 'False' otherwise.
+Failure will result if the radio is not connected.
+
+
 #### endSerialRead()
 
 ```python
@@ -79,7 +83,18 @@ endSerialRead(self)
 
 End reading from the serial port. 
 `getAccel()` and `getOrientation()` will now
-fail *even if* the radio is connected. 
+fail *even if* the radio is still connected. 
+
+Returns nothing. 
+
+##### isReady()
+
+```python
+isReady(self)
+```
+
+Returns True if the `SerialRadio` instance is ready 
+to read from the connected radio, and `False` otherwise.
 
 
 ##### getAccel()

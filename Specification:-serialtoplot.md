@@ -46,6 +46,8 @@ Notice there is an startup lag as we fill the first buffer.
 #### Attributes
 
 - **ser**: The internal PySerial representation of a serial port
+- **ready**: Boolean representing whether the SerialRadio is ready for reading
+
 
 #### Methods
 

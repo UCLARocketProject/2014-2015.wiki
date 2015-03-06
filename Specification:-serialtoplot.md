@@ -20,13 +20,13 @@ compare the GFLOPS for an average laptop and an Arduino Uno to see why.
 
 ## API
 
-### `serialtoplot` Class
+### `SerialRadio` Class
 
 ```python
-   class serialtoplot(object):
+   class SerialRadio(object):
 ```
 
-A `serialtoplot` object continuously reads data from the USB serial port
+A `SerialRadio` object continuously reads data from the USB serial port
 into a data buffer. We double-buffer, with a second buffer used
 for the next set of data while we process the first. 
 

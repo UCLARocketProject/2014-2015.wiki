@@ -48,14 +48,14 @@ Notice there is an startup lag as we fill the first buffer.
 #### __init__()
 
 ```python
-__init__(self, serialport, timeout)
+__init__(self, serialPort, timeout)
 ```
 
 Returns a new instance of a `serialtoplot` object. 
 
 Arguments (all required): 
 
-- `serialport`: The serial port name. Example: '/dev/tty.USB-Modem'
+- `serialPort`: The serial port name. Example: '/dev/tty.USB-Modem'
 - `timeout`:    The timeout limit, in seconds. Example: '5'
 
 

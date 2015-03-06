@@ -65,12 +65,21 @@ Arguments (all required):
 beginSerialRead(self)
 ```
 
+**Raises**: *SerialException* if device not found (e.g., disconnected)
+
+Begin reading from the serial port.
+`getAccel()` and `getOrientation()` will now
+succeed if the radio is connected. 
+
 #### endSerialRead()
 
 ```python
 endSerialRead(self)
 ```
 
+End reading from the serial port. 
+`getAccel()` and `getOrientation()` will now
+fail *even if* the radio is connected. 
 
 
 ##### getAccel()

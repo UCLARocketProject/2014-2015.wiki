@@ -43,9 +43,13 @@ format:           ---   ---
 Notice there is an startup lag as we fill the first buffer. 
 
 
+#### Attributes
+
+- **ser**: The internal PySerial representation of a serial port
+
 #### Methods
 
-#### __init__()
+##### __init__()
 
 ```python
 __init__(self, serialPort, timeout)
@@ -59,7 +63,7 @@ Arguments (all required):
 - `timeout`:    The timeout limit, in seconds. Example: '5'
 
 
-#### beginSerialRead()
+##### beginSerialRead()
 
 ```python
 beginSerialRead(self)
@@ -75,7 +79,7 @@ Returns 'True' upon success and 'False' otherwise.
 Failure will result if the radio is not connected.
 
 
-#### endSerialRead()
+##### endSerialRead()
 
 ```python
 endSerialRead(self)

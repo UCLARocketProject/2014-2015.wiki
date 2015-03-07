@@ -4,6 +4,9 @@ If you're interested in our general library of documentation
 for hardware and software used year-to-year, see the (aptly named) 
 [Documentation wiki](https://github.com/UCLARocketProject/Documentation/wiki). 
 
+## Schedule for 3rd Quarter, 2015
+
+[Gantt Chart](https://docs.google.com/spreadsheets/d/1Qpeaw_jZDi8_V-MtAAlIm5qt-CUSi8ZhqJV6J8tZVWY/edit?usp=sharing)
 
 ## Telemetry Data Chain
 

@@ -19,6 +19,8 @@ in real-time. See the
 [full description](https://github.com/UCLARocketProject/2014-2015/wiki/Overview:-Telemetry-Data-Chain)
 of this data chain.  
 
+### 
+
 ## Getting Started
 
 If you're new to Arduino, see [this introduction](https://github.com/UCLARocketProject/2014-2015/wiki/Intro-to-Arduino). When you (inevitably) run into issues, try these [common fixes](https://github.com/UCLARocketProject/2014-2015/wiki/Common-Arduino-Problems-and-their-fixes). See also our sensor package's [documentation]() and the documentation for [how we write](https://github.com/UCLARocketProject/2014-2015/wiki/SD-Card-Documentation) Arduino-received data to an onboard SD card.

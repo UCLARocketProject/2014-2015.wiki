@@ -2,6 +2,9 @@
 
 [RadioHead](http://www.airspayce.com/mikem/arduino/RadioHead/) looks promising. 
 
+Other [libraries](http://playground.arduino.cc/InterfacingWithHardware/Nrf24L01) specific 
+to our NRF24LO1f for testing. 
+
 ## Testing 
 
 To be used strictly for remote testing of our 10DOF sensor package:

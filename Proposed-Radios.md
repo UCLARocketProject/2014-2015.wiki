@@ -11,6 +11,8 @@ To be used strictly for remote testing of our 10DOF sensor package:
 
 - nRF24L01+ [~$30]: http://www.amazon.com/nRF24L01-Wireless-Transceiver-Arduino-Compatible/dp/B00E594ZX0/ref=sr_1_1?ie=UTF8&qid=1425097640&sr=8-1&keywords=2.4ghz+radio+arduino
 
+[Datasheet](http://www.nordicsemi.com/eng/content/download/2726/34069/file/nRF24L01P_Product_Specification_1_0.pdf) for the NRF24 and a comprehensive [tutorial](http://arduino-info.wikispaces.com/Nrf24L01-2.4GHz-HowTo). 
+
 ## Flight Radios
 
 For actual data transmission during flight, we have a few options: 

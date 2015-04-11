@@ -13,6 +13,8 @@ To be used strictly for remote testing of our 10DOF sensor package:
 
 [Datasheet](http://www.nordicsemi.com/eng/content/download/2726/34069/file/nRF24L01P_Product_Specification_1_0.pdf) for the NRF24 and a comprehensive [tutorial](http://arduino-info.wikispaces.com/Nrf24L01-2.4GHz-HowTo). 
 
+A [tutorial](http://arduinobasics.blogspot.com/2014/06/433-mhz-rf-module-with-arduino-tutorial.html) on a different radio module that may also be useful.
+
 ## Flight Radios
 
 For actual data transmission during flight, we have a few options: 

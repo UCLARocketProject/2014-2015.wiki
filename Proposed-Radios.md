@@ -1,6 +1,6 @@
 ## Radio Libraries 
 
-[RadioHead](http://www.airspayce.com/mikem/arduino/RadioHead/) looks promising. 
+[RadioHead](http://www.airspayce.com/mikem/arduino/RadioHead/) looks promising. ManiacBug made [a library](https://github.com/maniacbug/RF24) specific to our radio. It acts as our hardware driver, and RadioHead handles the networking.
 
 Other [libraries](http://playground.arduino.cc/InterfacingWithHardware/Nrf24L01) specific 
 to our NRF24LO1f for testing. 

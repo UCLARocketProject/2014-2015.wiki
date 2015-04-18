@@ -11,18 +11,15 @@ To be used strictly for remote testing of our 10DOF sensor package:
 
 - nRF24L01+ [~$30]: http://www.amazon.com/nRF24L01-Wireless-Transceiver-Arduino-Compatible/dp/B00E594ZX0/ref=sr_1_1?ie=UTF8&qid=1425097640&sr=8-1&keywords=2.4ghz+radio+arduino
 
-- **We are using this one**: [Sparkfun Radio](https://www.sparkfun.com/products/10154)
-
 [Datasheet](http://www.nordicsemi.com/eng/content/download/2726/34069/file/nRF24L01P_Product_Specification_1_0.pdf) for the NRF24 and a comprehensive [tutorial](http://arduino-info.wikispaces.com/Nrf24L01-2.4GHz-HowTo). 
 
 A [tutorial](http://arduinobasics.blogspot.com/2014/06/433-mhz-rf-module-with-arduino-tutorial.html) on a different radio module that may also be useful.
 
 ## Flight Radios
 
-For actual data transmission during flight, we have a few options: 
+For actual data transmission during flight we are using: 
 
-- RFM22B-S2 (434 MHz) [~$30]: https://www.sparkfun.com/products/11018
-- Xbee (433 or 900 MHz)
+- RFM22B-S2 (434 MHz): [Sparkfun Radio](https://www.sparkfun.com/products/10154)
 
 ## Transmitting Libraries
 

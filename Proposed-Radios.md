@@ -21,6 +21,22 @@ For actual data transmission during flight we are using:
 
 - RFM22B-S2 (434 MHz): [Sparkfun Radio](https://www.sparkfun.com/products/10154)
 
+### RFM22-B-S2 Wiring
+
+    Chip        Arduino Uno      RadioHead Terminology
+    GND         GND              GND
+    3.3V        3.3V             VCC
+    CSN         D10              NSEL
+    SDO         D12              SDO
+    SDI         D11              SDI
+    SCK         D13              SCK
+    CSN         D10              NSEL
+    IRQ         D2               NIRQ
+    TXANT       [Off-Arduino; wire to GPIO0 instead]
+    RXANT       [Off-Arduino; wire to GPIO1 instead] 
+    ANT         [Nothing]
+    GPIO2       [Nothing]
+
 ## Transmitting Libraries
 
 - [Radio Head](http://www.airspayce.com/mikem/arduino/RadioHead/classRH__NRF24.html)

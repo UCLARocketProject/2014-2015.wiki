@@ -22,6 +22,9 @@ in real-time. See the
 [full description](https://github.com/UCLARocketProject/2014-2015/wiki/Overview:-Telemetry-Data-Chain)
 of this data chain.  
 
+Click through to find our [proposed radios](https://github.com/UCLARocketProject/2014-2015/wiki/Proposed-Radios)
+and their [testing plan](https://github.com/UCLARocketProject/2014-2015/wiki/Radio-System-Testing).
+
 ### 
 
 ## Getting Started

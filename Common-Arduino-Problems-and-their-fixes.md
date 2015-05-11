@@ -12,4 +12,4 @@ Looks like: *Ê±|è_üôèÿ<äÿ_¶,Óÿ(Òèý(oÿ´,_ü8èú_ü8
 
 # I Can't Print Floats to a String using sprintf (or any sprintf problem)
 
-In embedded C you don't have full access to all of the sprintf commands you do normally.
+In some embedded C you don't have full access to all of the sprintf commands you do normally.

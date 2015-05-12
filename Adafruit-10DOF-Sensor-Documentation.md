@@ -33,6 +33,9 @@ This chip is communicating to the Arduino using the I2C protocol.
 
 * Connect the VIN on the card to the 5V on the Arduino.
 
+## Testing and Verifications
+
+
 ## External Resources 
 
 [Accel/Magnetometer Datasheet](http://www.adafruit.com/datasheets/LSM303DLHC.PDF) Use this for resetting the registers to increase sampling rate.

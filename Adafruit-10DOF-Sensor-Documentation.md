@@ -35,6 +35,8 @@ This chip is communicating to the Arduino using the I2C protocol.
 
 ## Testing and Verifications
 
+### Accelerometer
+Tested accelerometer in order to determine the conversion factor between the units that raw data comes as to m/s^2. The test consisted of keeping the accelerometer as still as possible while in the upright position. This allows the accelerometer to measure the acceleration only in the z-direction. This gives us a non-zero value for our acceleration in the z-direction. This also gives us a "zero" value for the x- and y-directions of acceleration. This test needs to be repeated in different orientations and with a time stamp in order to properly integrate the data to get velocity, and position. 
 
 ## External Resources 
 
